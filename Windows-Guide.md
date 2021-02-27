@@ -31,6 +31,7 @@
 - Navigate to the folder location where you like to keep the bot files
 - Run the following commands:
 ```bash
+npm install # Installs required dependencies
 npm run build # Compiles bot code
 npm run start # Starts bot
 ```
@@ -38,10 +39,11 @@ npm run start # Starts bot
 You should see a message saying your bot is online!
   
 # IMPORTANT THINGS TO NOTE
+- It is up to you to maintain the `.env` file. If any categories or other channels, it is your responsibility to reflect those changes in the `.env` file. To edit, follow the same process in the "Bot Settings" section.
 - If any bot settings are incorrect, you will be notified and the bot will shut down
-- To update the bot, navigate to your bot folder within Command Prompt and run the following commands:
-```bash
+- To update the bot, navigate to your bot folder and run the following commands:
+```shell
 git pull # Fetches updates
 npm run build # Compiles bot code
 ```
-- You only have to run `npm run build` upon initial setup and on updates. To start the bot, just run `npm run start`. To stop, press `CTRL+C` in Command Prompt.
+- You only have to run `npm run build` upon initial setup and on updates. To start the bot, just run `npm run start`. To stop, press `CTRL+C`.
