@@ -39,7 +39,7 @@ npm run start # Starts bot
 You should see a message saying your bot is online!
   
 # IMPORTANT THINGS TO NOTE
-- It is up to you to maintain the `.env` file. If any categories or other channels, it is your responsibility to reflect those changes in the `.env` file. To edit, follow the same process in the "Bot Settings" section.
+- It is up to you to maintain the `.env` file. If any categories or other channels change, it is your responsibility to reflect those changes in the `.env` file. To edit, follow the same process in the "Bot Settings" section.
 - If any bot settings are incorrect, you will be notified and the bot will shut down
 - To update the bot, navigate to your bot folder and run the following commands:
 ```shell
