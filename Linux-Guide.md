@@ -1,22 +1,22 @@
 # Node.js
 - Retrieve the installation script for Node v14 with the following:
-```shell-session
-$ cd ~
-$ curl -sL https://deb.nodesource.com/setup_14.x -o nodesource_setup.sh
+```
+cd ~
+curl -sL https://deb.nodesource.com/setup_14.x -o nodesource_setup.sh
 ```
 
 - Install Node with:
-```shell-session
-$ sudo bash nodesource_setup.sh
-$ sudo apt install nodejs
+```shell
+sudo bash nodesource_setup.sh
+sudo apt install nodejs
 ```
 
 - Verify the installation with:
-```shell-session
-$ node -v
+```shell
+node -v
 
-(Output)
-v14.16.0
+# (Output)
+# v14.16.0
 ```
 
 # Getting Cherry
@@ -48,7 +48,7 @@ v14.16.0
 - Open Command Prompt
 - Navigate to the folder location where you like to keep the bot files
 - Run the following commands:
-```shell-session
+```shell
 npm install # Installs required dependencies
 npm run build # Compiles bot code
 npm run start # Starts bot
@@ -60,7 +60,7 @@ You should see a message saying your bot is online!
 - It is up to you to maintain the `.env` file. If any categories or other channels, it is your responsibility to reflect those changes in the `.env` file. To edit, follow the same process in the "Bot Settings" section; however, type `nano .env` instead to edit the file.
 - If any bot settings are incorrect, you will be notified and the bot will shut down
 - To update the bot, navigate to your bot folder and run the following commands:
-```shell-session
+```shell
 git pull # Fetches updates
 npm run build # Compiles bot code
 ```
