@@ -11,7 +11,7 @@
 # Bot Settings
 - Open Finder
 - Navigate to your bot folder
-- Open the file named `example.env` with any text editor of your choosing (i.e., TextEdit, Visual Studio Code, etc.)
+- Open the file named `example.env` with the command `nano example.env`
 - Edit the below settings in the file with the values you'd like to use **(DO NOT PUT SPACES AFTER THE `=` SIGN OR THE COMMAS)**
   - `ACTIVITY_NAME` - the activity name for the bot's custom status, maximum length is 40 characters
   - `ACTIVITY_TYPE` - one of `listening to`, `playing`, or `watching`
@@ -24,13 +24,17 @@
   - `PREFIX` - your bot's prefix (must contain at least one special character, maximum length of 3 characters, and no spaces)
   - `SERVER_ID` - the server ID that your bot will run in, a **single** server ID
   - `TOKEN` - your bot token
-- Save the file with the name `.env` **(ensure that the file type is "ENV File")**
+- Once finished editing, press `CTRL+X` to save your changes
+- When it asks `Save modified buffer?`, type `y`
+- When it asks `File name to write:`, type `.env`
+- When it asks `Save file under DIFFERENT NAME?`, type `y`
 
 # Running the bot
 - Open Terminal
 - Navigate to the folder location where you like to keep the bot files
 - Run the following commands:
 ```bash
+npm install # Installs required dependencies
 npm run build # Compiles bot code
 npm run start # Starts bot
 ```
@@ -38,10 +42,11 @@ npm run start # Starts bot
 You should see a message saying your bot is online!
 
 # IMPORTANT THINGS TO NOTE
+- It is up to you to maintain the `.env` file. If any categories or other channels change, it is your responsibility to reflect those changes in the `.env` file. To edit, follow the same process in the "Bot Settings" section.
 - If any bot settings are incorrect, you will be notified and the bot will shut down
-- To update the bot, navigate to your bot folder within Command Prompt and run the following commands:
-```bash
+- To update the bot, navigate to your bot folder and run the following commands:
+```shell
 git pull # Fetches updates
 npm run build # Compiles bot code
 ```
-- You only have to run `npm run build` upon initial setup and on updates. To start the bot, just run `npm run start`. To stop, press `CTRL+C` in Command Prompt.
+- You only have to run `npm run build` upon initial setup and on updates. To start the bot, just run `npm run start`. To stop, press `CTRL+C`.
