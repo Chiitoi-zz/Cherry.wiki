@@ -1,18 +1,18 @@
 # Node.js
 - Retrieve the installation script for Node v14 with the following:
-```shell-session
+```bash
 $ cd ~
 $ curl -sL https://deb.nodesource.com/setup_14.x -o nodesource_setup.sh
 ```
 
 - Install Node with:
-```shell-session
+```bash
 $ sudo bash nodesource_setup.sh
 $ sudo apt install nodejs
 ```
 
 - Verify the installation with:
-```shell-session
+```bash
 $ node -v
 
 (Output)
