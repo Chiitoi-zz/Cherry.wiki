@@ -45,7 +45,6 @@ node -v
 - When it asks `Save file under DIFFERENT NAME?`, type `y`
 
 # Running the bot
-- Open Command Prompt
 - Navigate to the folder location where you like to keep the bot files
 - Run the following commands:
 ```shell
