@@ -31,9 +31,9 @@
 - Navigate to the folder location where you like to keep the bot files
 - Run the following commands:
 ```bash
-npm install # Installs required dependencies
-npm run build # Compiles bot code
-npm run start # Starts bot
+npm install
+npm run build
+npm run start
 ```
 
 You should see a message saying your bot is online!
@@ -43,7 +43,7 @@ You should see a message saying your bot is online!
 - If any bot settings are incorrect, you will be notified and the bot will shut down
 - To update the bot, navigate to your bot folder and run the following commands:
 ```shell
-git pull # Fetches updates
-npm run build # Compiles bot code
+git pull
+npm run build
 ```
 - You only have to run `npm run build` upon initial setup and on updates. To start the bot, just run `npm run start`. To stop, press `CTRL+C`.
