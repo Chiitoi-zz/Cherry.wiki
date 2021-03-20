@@ -5,7 +5,7 @@
 # Getting Cherry
 - Open Command Prompt **(keep it open during this entire process)**
 - Navigate to the folder location where you like to keep the bot files
-- Clone the repository using `git clone https://github.com/Chiitoi/Cherry.git Cherry`
+- Clone the repository using `git clone --single-branch -b main https://github.com/Chiitoi/Cherry.git Cherry`
   - The `Cherry` at the end is just the name of the folder for the bot files. You may use any name here; if no name is provided, `Cherry` will be used as the name.
 
 # Bot Settings
