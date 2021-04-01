@@ -27,7 +27,7 @@ Cherry has some modified versions available. They are minor enhancements that ma
 # The `.env` file
 - Open Windows Explorer (WINDOWS + E)
 - Go inside your bot folder using `cd Cherry` (if your bot folder is named "Cherry")
-- Open the file named `example.env` with the command `nano example.env`
+- Open the file named `example.env` with any text editor of your choosing (i.e., Notepad, Visual Studio Code, etc.)
 - Edit the settings in the file with the values you'd like to use **(DO NOT PUT SPACES AFTER THE `=` SIGN OR THE COMMAS)**. Below is a list of the possible settings you may see: 
   - `BOT_CHANNEL_IDS` - channel IDs where non-admins can run commands from the **Utility** category, separated by commas (if multiple channel IDs are used).
   - `CATEGORY_IDS` - category channel IDs that your bot will check during an invite check, separated by commas (if multiple channel IDs are used).
