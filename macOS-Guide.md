@@ -37,6 +37,7 @@ Cherry has some modified versions available. They are minor enhancements that ma
   - `INTERVAL` - the time taken per request (in milliseconds), must be an integer from 1000 - 5000 **(LOWER = FASTER)**.
   - `LOG_CHANNEL_ID` - the channel ID that your bot post any rate limit issues in, a **single** channel ID.
   - `PREFIX` - your bot's prefix (must contain at least one special character, maximum length of 3 characters, and no spaces).
+  - `PRESENCE_STATUS` - either `dnd`, `idle`, `invisible`, or `online`.
   - `SERVER_ID` - the server ID that your bot will run in, a **single** server ID.
   - `SERVER_IDS` - the server IDs that your bot will run in, separated by commas (if multiple server IDs are used). **(only used in mod/multiple-guilds)**
   - `STATUS` - your bot's status
