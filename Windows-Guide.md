@@ -45,6 +45,8 @@ Cherry has some modified versions available. They are minor enhancements that ma
   - `STATUS_2` - your bot's status **(only used in mod/multiple-statuses)**
   - `STATUS_3` - your bot's status **(only used in mod/multiple-statuses)**
   - `TOKEN` - your bot token.
+  - `VALIDATE` - either `true` or `false`, validates provided configuration **(NOTE: This is a little buggy; so, please use it with caution)**.
+
 - Save the file with the name `.env` **(ensure that the file type is "ENV File")**
   
 # Running your bot
